@@ -1,6 +1,6 @@
 # Base de données
 
-![Base de données](https://i.imgur.com/3R4vZH3.png)
+![Base de données](https://i.imgur.com/9PaQwfH.png)
 
 # Interface utilisateur
 
