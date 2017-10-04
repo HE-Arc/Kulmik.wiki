@@ -4,6 +4,8 @@
 * Lister les aliments selon leur type (fruits, légumes, céréales, ..) et selon leur situation (frigo, congélateur, autre)
 * Permettre la création, modification et la suppression des aliments
 * Système de code couleurs si la date de péremption est proche (jaune) ou dépassée (rouge)
+* Système d'alerte aliments périmés
+* Proposition de quelques frigo types (aussi utilisable sans devoir se loguer)
 
 # Objectifs avancés
 
