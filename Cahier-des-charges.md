@@ -6,6 +6,7 @@
 * Système de code couleurs si la date de péremption est proche (jaune) ou dépassée (rouge)
 * Système d'alerte aliments périmés
 * Proposition de quelques frigo types (aussi utilisable sans devoir se loguer)
+* Dates de péremption-types pour chaque type d'aliments
 
 # Objectifs avancés
 
