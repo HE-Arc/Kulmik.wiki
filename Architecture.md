@@ -11,4 +11,30 @@ Donc la date d'achat peut être calculé par :
 
 # Interface utilisateur
 
-_En cours de construction_
+## Page d'accueil
+
+![Page home](https://i.imgur.com/w1K0laO.png)
+
+## Page lors de la connexion avec un compte
+
+![Page connected](https://i.imgur.com/DIC7Rvq.png)
+
+## Page des frigos
+
+![Page cupboard](https://i.imgur.com/U9X01dJ.png)
+
+## Page des aliments
+
+![Page aliment](https://i.imgur.com/Kam2oPQ.png)
+
+## Pop-up ajout d'aliment
+
+![Pop-up aliment](https://i.imgur.com/PV1YY7M.png)
+
+## Pop-up ajout armoire à aliment
+
+![Pop-up cupboard](https://i.imgur.com/wPnSgx8.png)
+
+## Pop-up ajout catégorie
+
+![Pop-up category](https://i.imgur.com/LDPdw84.png)
